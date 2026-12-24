@@ -41,7 +41,7 @@ Sales and profit rose sharply in 2023 with a slightly better margin. Before trea
 
 ## 📊 Dashboard Preview
 
-![Dashboard Snapshot 1](./Dashboard%20Snapshot%201.png)
+![Dashboard Snapshot 1](./DashBoard%20Snapshot%201.png)
 
 
 ## 📑 Project Presentation
