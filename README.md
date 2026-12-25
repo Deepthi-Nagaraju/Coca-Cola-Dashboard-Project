@@ -1,4 +1,4 @@
-## 🥤 Coca-Cola US Retail Sales Report
+# 🥤 Coca-Cola US Retail Sales Report
 
 ## 🎯 Objective
 * To analyse Coca-Cola beverage sales in the US for 2022 and 2023 by product, retailer, region and quarter, using an interactive Excel dashboard.
